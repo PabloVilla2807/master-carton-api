@@ -1,0 +1,239 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\application\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\application\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\infraestructure\\clients\\userwsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\infraestructure\\clients\\userwsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\infraestructure\\configuration\\userwsoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\infraestructure\\configuration\\userwsoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\application\\interfaces\\iuserwsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\application\\interfaces\\iuserwsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\infraestructure\\configuration\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\infraestructure\\configuration\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\common\\helpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\common\\helpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|c:\\users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\common\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB428A52-F8A5-40E9-A224-A6066A6150CA}|master-carton-api\\master-carton-api.csproj|solutionrelative:master-carton-api\\common\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Application\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "master-carton-api\\Application\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Application\\Services\\JwtService.cs",
+              "RelativeToolTip": "master-carton-api\\Application\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T18:53:30.618Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "master-carton-api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\appsettings.Development.json",
+              "RelativeToolTip": "master-carton-api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T21:48:46.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserWsOptions.cs",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Infraestructure\\Configuration\\UserWsOptions.cs",
+              "RelativeDocumentMoniker": "master-carton-api\\Infraestructure\\Configuration\\UserWsOptions.cs",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Infraestructure\\Configuration\\UserWsOptions.cs",
+              "RelativeToolTip": "master-carton-api\\Infraestructure\\Configuration\\UserWsOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T21:42:20.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUserWsClient.cs",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Application\\Interfaces\\IUserWsClient.cs",
+              "RelativeDocumentMoniker": "master-carton-api\\Application\\Interfaces\\IUserWsClient.cs",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Application\\Interfaces\\IUserWsClient.cs",
+              "RelativeToolTip": "master-carton-api\\Application\\Interfaces\\IUserWsClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T20:02:24.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\appsettings.json",
+              "RelativeDocumentMoniker": "master-carton-api\\appsettings.json",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\appsettings.json",
+              "RelativeToolTip": "master-carton-api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T19:50:52.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Program.cs",
+              "RelativeDocumentMoniker": "master-carton-api\\Program.cs",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Program.cs",
+              "RelativeToolTip": "master-carton-api\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T18:55:18.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Infraestructure\\Configuration\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "master-carton-api\\Infraestructure\\Configuration\\JwtOptions.cs",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Infraestructure\\Configuration\\JwtOptions.cs",
+              "RelativeToolTip": "master-carton-api\\Infraestructure\\Configuration\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T18:54:24.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserWsClient.cs",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Infraestructure\\Clients\\UserWsClient.cs",
+              "RelativeDocumentMoniker": "master-carton-api\\Infraestructure\\Clients\\UserWsClient.cs",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Infraestructure\\Clients\\UserWsClient.cs",
+              "RelativeToolTip": "master-carton-api\\Infraestructure\\Clients\\UserWsClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T18:54:14.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "master-carton-api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Controllers\\AuthController.cs*",
+              "RelativeToolTip": "master-carton-api\\Controllers\\AuthController.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T18:54:02.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Helpers.cs",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Common\\Helpers.cs",
+              "RelativeDocumentMoniker": "master-carton-api\\Common\\Helpers.cs",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Common\\Helpers.cs",
+              "RelativeToolTip": "master-carton-api\\Common\\Helpers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T18:53:46.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Constants.cs",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Common\\Constants.cs",
+              "RelativeDocumentMoniker": "master-carton-api\\Common\\Constants.cs",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Common\\Constants.cs",
+              "RelativeToolTip": "master-carton-api\\Common\\Constants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T18:53:44.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "master-carton-api\\Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\te-villap\\source\\repos_new_server\\master-carton-api\\master-carton-api\\Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "master-carton-api\\Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T18:53:29.828Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
